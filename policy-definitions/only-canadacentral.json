@@ -1,0 +1,17 @@
+{
+  "if": {
+    "allOf": [
+      {
+        "field": "location",
+        "notEquals": "canadacentral"
+      },
+      {
+        "field": "location",
+        "notEquals": "global"
+      }
+    ]
+  },
+  "then": {
+    "effect": "deny"
+  }
+}
